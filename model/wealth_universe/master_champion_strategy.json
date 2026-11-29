@@ -1,0 +1,36 @@
+{
+  "candidate": "Bullish_Momentum_Expansion",
+  "genome": {
+    "name": "Bullish_Momentum_Expansion",
+    "entry_type": "MOMENTUM_BREAKOUT",
+    "entry_param": 0.012,
+    "regime_filter": "SMA_200_BULL",
+    "target_atr": 2.5,
+    "stop_atr": 1.0,
+    "max_bars": 10
+  },
+  "total_trades": 529,
+  "overall_win_rate": 46.12,
+  "overall_payoff": 2.02,
+  "combined_net_roi": 549.58,
+  "asset_breakdown": {
+    "S&P 500": {
+      "trades": 159,
+      "wr": 39.62264150943396,
+      "payoff": 1.7937862188659506,
+      "roi": 23.091554869455003
+    },
+    "NIFTY 50": {
+      "trades": 110,
+      "wr": 47.27272727272727,
+      "payoff": 1.9016995089774222,
+      "roi": 57.620767949526076
+    },
+    "BITCOIN": {
+      "trades": 260,
+      "wr": 49.61538461538461,
+      "payoff": 1.8956851108166073,
+      "roi": 468.8660606561917
+    }
+  }
+}

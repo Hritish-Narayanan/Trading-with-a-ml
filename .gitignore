@@ -1,0 +1,11 @@
+# Environment & virtual environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Runtime logs & state
+*.log
+*.pid
+model/wealth_universe/daemon.pid
+model/wealth_universe/live_daemon.log
